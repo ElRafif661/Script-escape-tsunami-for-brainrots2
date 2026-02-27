@@ -1,0 +1,237 @@
+Generate Script
+ROBLOX: Escape tsunami for brainrots
+
+Download All
+client
+-- Create a new LocalScript
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local UserInputService = game:GetService("UserInputService")
+local TweenService = game:GetService("TweenService")
+local RunService = game:GetService("RunService")
+
+-- Create a new ScreenGui for the UI
+local ScreenGui = Instance.new("ScreenGui")
+ScreenGui.Parent = Players.LocalPlayer.PlayerGui
+
+-- Create a new Frame for the UI
+local Frame = Instance.new("Frame")
+Frame.Parent = ScreenGui
+Frame.Size = UDim2.new(0, 300, 0, 200)
+Frame.Position = UDim2.new(0, 0, 0, 0)
+Frame.BackgroundTransparency = 0.5
+
+-- Create a new TextLabel for the UI
+local TextLabel = Instance.new("TextLabel")
+TextLabel.Parent = Frame
+TextLabel.Size = UDim2.new(0, 300, 0, 50)
+TextLabel.Position = UDim2.new(0, 0, 0, 0)
+TextLabel.BackgroundTransparency = 1
+TextLabel.Text = "Escape Tsunami"
+TextLabel.Font = Enum.Font.SourceSansBold
+TextLabel.TextSize = 24
+TextLabel.TextColor3 = Color3.new(1, 1, 1)
+
+-- Create a new TextLabel for the UI
+local TextLabel2 = Instance.new("TextLabel")
+TextLabel2.Parent = Frame
+TextLabel2.Size = UDim2.new(0, 300, 0, 50)
+TextLabel2.Position = UDim2.new(0, 0, 0, 50)
+TextLabel2.BackgroundTransparency = 1
+TextLabel2.Text = "Collect Infinity Coins to Escape"
+TextLabel2.Font = Enum.Font.SourceSans
+TextLabel2.TextSize = 18
+TextLabel2.TextColor3 = Color3.new(1, 1, 1)
+
+-- Create a new TextLabel for the UI
+local TextLabel3 = Instance.new("TextLabel")
+TextLabel3.Parent = Frame
+TextLabel3.Size = UDim2.new(0, HasBeenSet, 0, 50)
+TextLabel3.Position = UDim2.new(0, 0, 0, 100)
+TextLabel3.BackgroundTransparency = 1
+TextLabel3.Text = "Coins: 0"
+TextLabel3.Font = Enum.Font.SourceSans
+TextLabel3.TextSize = 18
+TextLabel3.TextColor3 = Color3.new(1, 1, 1)
+
+-- Create a new UIListLayout for the UI
+local UIListLayout = Instance.new("UIListLayout")
+UIListLayout.Parent = Frame
+UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout.FillDirection = Enum.FillDirection.Vertical
+
+-- Create a new Script for the game logic
+local Script = Instance.new("Script")
+Script.Parent = game.StarterPlayerScripts
+
+-- Get the Player object
+local Player = Players.LocalPlayer
+
+-- Get the Character object
+local Character = Player.Character
+
+-- Get the Humanoid object
+local Humanoid = Character:WaitForChild("Humanoid")
+
+-- Get the HumanoidRootPart object
+local HumanoidRootPart = Character:WaitForChild("HumanoidRootPart")
+
+-- Get the Head object
+local Head = Character:WaitForChild("Head")
+
+-- Get the Camera object
+local Camera = game.Workspace.CurrentCamera
+
+-- Create a new event for the game logic
+local event = Instance.new("Event")
+event.Name = "TsunamiEvent"
+event.Parent = game.ReplicatedStorage
+
+-- Create a new function for the game logic
+local function onTsunamiEvent()
+    -- Get the Tsunami object
+    local Tsunami = event:WaitForChild("Tsunami")
+
+    -- Get the TsunamiPart object
+    local TsunamiPart = Tsunami:WaitForChild("TsunamiPart")
+
+    -- Get the TsunamiSpeed object
+    local TsunamiSpeed = Tsunami:WaitForChild("TsunamiSpeed")
+
+    -- Get the TsunamiDirection object
+    local TsunamiDirection = Tsunami:WaitForChild("TsunamiDirection")
+
+    -- Get the TsunamiSpeedValue object
+    local TsunamiSpeedValue = TsunamiSpeed:WaitForChild("TsunamiSpeedValue")
+
+    -- Get the TsunamiDirectionValue object
+    local TsunamiDirectionValue = TsunamiDirection:WaitForChild("TsunamiDirectionValue")
+
+    -- Set the TsunamiSpeedValue object
+    TsunamiSpeedValue.Value = 10
+
+    -- Set the TsunamiDirectionValue object
+    TsunamiDirectionValue.Value = 1
+
+    -- Create a new tween for the TsunamiPart object
+    local tween = TweenService:Create(TsunamiPart, TweenInfo.new(5), {CFrame = CFrame.new(0, 0, 0)})
+
+    -- Play the tween
+    tween:Play()
+
+    -- Wait for the tween to finish
+    tween:Wait()
+
+    -- Get the TsunamiPart object
+    TsunamiPart = Tsunami:WaitForChild("TsunamiPart")
+
+    -- Set the TsunamiPart object
+    TsunamiPart.CFrame = CFrame.new(0, 0, 0)
+
+    -- Create a new tween for the TsunamiPart object
+    tween = TweenService:Create(TsunamiPart, TweenInfo.new(5), {CFrame = CFrame.new(0, 0, 0)})
+
+    -- Play the tween
+    tween:Play()
+
+    -- Wait for the tween to finish
+    tween:Wait()
+
+    -- Get the TsunamiPart object
+    TsunamiPart = Tsunami:WaitForChild("TsunamiPart")
+
+    -- Set the TsunamiPart object
+    TsunamiPart.CFrame = CFrame.new(0, 0, 0)
+
+    -- Create a new tween for the TsunamiPart object
+    tween = TweenService:Create(TsunamiPart, TweenInfo.new(5), {CFrame = CFrame.new(0, 0, 0)})
+
+    -- Play the tween
+    tween:Play()
+
+    -- Wait for the tween to finish
+    tween:Wait()
+
+    -- Get the TsunamiPart object
+    TsunamiPart = Tsunami:WaitForChild("TsunamiPart")
+
+    -- Set the TsunamiPart object
+    TsunamiPart.CFrame = CFrame.new(0, 0, 0)
+
+    -- Create a new tween for the TsunamiPart object
+    tween = TweenService:Create(TsunamiPart, TweenInfo.new(5), {CFrame = CFrame.new(0, 0, 0)})
+
+    -- Play the tween
+    tween:Play()
+
+    -- Wait for the tween to finish
+    tween:Wait()
+
+    -- Get the TsunamiPart object
+    TsunamiPart = Tsunami:WaitForChild("TsunamiPart")
+
+    -- Set the TsunamiPart object
+    TsunamiPart.CFrame = CFrame.new(0, 0, 0)
+
+    -- Create a new tween for the TsunamiPart object
+    tween = TweenService:Create(TsunamiPart, TweenInfo.new(5), {CFrame = CFrame.new(0, 0, 0)})
+
+    -- Play the tween
+    tween:Play()
+
+    -- Wait for the tween to finish
+    tween:Wait()
+
+    -- Get the TsunamiPart object
+    TsunamiPart = Tsunami:WaitForChild("TsunamiPart")
+
+    -- Set the TsunamiPart object
+    TsunamiPart.CFrame = CFrame.new(0, 0, 0)
+
+    -- Create a new tween for the TsunamiPart object
+    tween = TweenService:Create(TsunamiPart, TweenInfo.new(5), {CFrame = CFrame.new(0, 0, 0)})
+
+    -- Play the tween
+    tween:Play()
+
+    -- Wait for the tween to finish
+    tween:Wait()
+
+    -- Get the TsunamiPart object
+    TsunamiPart = Tsunami:WaitForChild("TsunamiPart")
+
+    -- Set the TsunamiPart object
+    TsunamiPart.CFrame = CFrame.new(0, 0, 0)
+
+    -- Create a new tween for the TsunamiPart object
+    tween = TweenService:Create(TsunamiPart, TweenInfo.new(5), {CFrame = CFrame.new(0, 0, 0)})
+
+    -- Play the tween
+    tween:Play()
+
+    -- Wait for the tween to finish
+    tween:Wait()
+
+    -- Get the TsunamiPart object
+    TsunamiPart = Tsunami:WaitForChild("TsunamiPart")
+
+    -- Set the TsunamiPart object
+    TsunamiPart.CFrame = CFrame.new(0, 0, 0)
+
+    -- Create a new tween for the TsunamiPart object
+    tween = TweenService:Create(TsunamiPart, TweenInfo.new(5), {CFrame = CFrame.new(0, 0, 0)})
+
+    -- Play the tween
+    tween:Play()
+
+    -- Wait for the tween to finish
+    tween:Wait()
+
+    -- Get the TsunamiPart object
+    TsunamiPart = Tsunami:WaitForChild("TsunamiPart")
+
+    -- Set the TsunamiPart object
+    TsunamiPart.CFrame = CFrame.new(0, 0, 0)
+
+    -- Create a new tween for the TsunamiPart object
+    tween = TweenService:Create
